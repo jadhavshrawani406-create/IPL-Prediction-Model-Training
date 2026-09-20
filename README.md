@@ -1,2 +1,2 @@
 # IPL-Prediction-Model-Training
-Machine learning model that predicts IPL match winners from team, venue and in-match performance data.
+Regression model predicting IPL first-innings score from match-state data.
